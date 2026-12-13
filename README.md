@@ -1,4 +1,77 @@
-## Hi there 👋
+# 👋 Hi, I'm Keerthana N!
+
+### 💻 Computer Science Engineering Student | Aspiring Software Developer
+
+Welcome to my GitHub profile! I'm a passionate Computer Science Engineering student interested in building innovative solutions and exploring new technologies.
+
+- 🔭 Exploring Software Development and AI-based projects.
+- 🌱 Currently learning Java, Python, DSA and Web Development.
+- 🤖 Interested in Artificial Intelligence and Cybersecurity.
+- 💡 Love solving problems and building real-world applications.
+- 🚀 Always excited to learn, collaborate and grow.
+
+---
+
+### 🛠️ Tech Stack & Skills
+
+**Programming Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C]
+**Web Technologies**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Database & Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+### 🎯 Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Cybersecurity
+- Web Development
+- Data Structures & Algorithms
+- Software Development
+
+---
+
+### 🚀 Featured Projects
+
+- 📚 Smart Library Book Finder and Indoor Navigation System
+- 🤖 AI-based Supply Chain Disruption and Replanning System
+- 🛡️ Malicious Message Detection System
+
+---
+
+### 🏆 Achievements
+
+- Participated in Smart India Hackathon.
+- Hackathon award winner.
+- Interested in innovation, teamwork and problem-solving.
+
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github.com/keerthanakunchi2006-wq)
+
+---
+
+### 🤝 Connect With Me
+
+[![LinkedIn](www.linkedin.com/in/keerthana-n-01478243b)
+
+---
+
+⭐ *"Learning every day, building every day, growing every day."*
 
 <!--
 **keerthanakunchi2006-wq/keerthanakunchi2006-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
