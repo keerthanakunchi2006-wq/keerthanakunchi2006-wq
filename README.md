@@ -18,7 +18,8 @@ Welcome to my GitHub profile! I'm a passionate Computer Science Engineering stud
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C]
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+
 **Web Technologies**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -61,17 +62,23 @@ Welcome to my GitHub profile! I'm a passionate Computer Science Engineering stud
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github.com/keerthanakunchi2006-wq)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
 
 ---
 
 ### 🤝 Connect With Me
 
-[![LinkedIn](www.linkedin.com/in/keerthana-n-01478243b)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
 
 ---
 
 ⭐ *"Learning every day, building every day, growing every day."*
+
+
+
+
 
 <!--
 **keerthanakunchi2006-wq/keerthanakunchi2006-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
