@@ -62,9 +62,9 @@ Welcome to my GitHub profile! I'm a passionate Computer Science Engineering stud
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=https://github.com/keerthanakunchi2006-wq&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=keerthanakunchi2006-wq&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=https://github.com/keerthanakunchi2006-wq&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=keerthanakunchi2006-wq&layout=compact&theme=tokyonight)
 
 ---
 
