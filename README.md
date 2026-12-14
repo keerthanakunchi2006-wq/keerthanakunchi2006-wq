@@ -33,6 +33,14 @@ Welcome to my GitHub profile! I'm a passionate Computer Science Engineering stud
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+**🤖 AI Tools**
+
+![Kiro](https://img.shields.io/badge/Kiro-6C5CE7?style=for-the-badge)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge)
+![Lovable](https://img.shields.io/badge/Lovable-FF69B4?style=for-the-badge)
+
 ---
 
 ### 🎯 Areas of Interest
