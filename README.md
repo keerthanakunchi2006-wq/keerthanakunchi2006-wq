@@ -43,6 +43,10 @@ Welcome to my GitHub profile! I'm a passionate Computer Science Engineering stud
 
 ---
 
+### 🔥 GitHub Contribution Streak
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=keerthanakunchi2006-wq&theme=tokyonight)
+
 ### 🎯 Areas of Interest
 
 - Artificial Intelligence & Machine Learning
